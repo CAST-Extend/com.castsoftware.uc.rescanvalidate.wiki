@@ -176,13 +176,15 @@ If the same transaction is coming as added and deleted, then that check should b
 
 This check shows whether new metrics added in the current re scan or if there is any metrics lost as compared to the previous re scan.
 
-* Check 16: Added or Lost Metrics Check 
-* 16.1: Added or Lost Metrics check
+* Check 17: AEP Check 
+* 17.1: AEFP/AETP ratio check
 
-This check shows whether new metrics added in the current re scan or if there is any metrics lost as compared to the previous re scan.
-* 16.1: Added or Lost Metrics check
+    AEFP/AETP ratio should be 70/30 ideally (make the threshold configurable). If the ratio is not compliant then it 
+ should be flagged as red and Irrespective of the ratio there should be an option to export the list of AETP objects (excluding unchanged objects)
+   
+* 17.2: AFP has moved to technical Objects check
 
-This check shows whether new metrics added in the current re scan or if there is any metrics lost as compared to the previous re scan.
+This check any object which was earlier contributing to AFP has moved to technical Objects (if yes then this check should be flagged as red and a list of those objects with their previous transaction entry points should be populated )
 
 
 <a name="KnownIssues"></a>

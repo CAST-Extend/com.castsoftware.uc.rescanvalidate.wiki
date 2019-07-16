@@ -20,7 +20,7 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 
 ## **Introduction**
 
-CAST AIP is a complete solution for measuring an application. It becomes very critical to ensure that the application is configured right, and the analysis results are complete. This kit is an effort to ensure that all the configurations are done right, and the analysis results are complete. This is focused on doing the maximum checks in the minimum time as it comes up as a package of results rather than individual doing the individual checks. 
+The Validation Extention executes page displays the results for the application having been run automatically as part of the after_snapshot extentions. The detail of the validation check results and actions are shown and explained below. Once the validation results have been reviewed the "Delivery advice (by Consultant) can be selected "Ready for Delivery" or "Rework Required", adding in comments if required and pressing the "Generate email summary of probes" button to email a summary of the check results.
 
 
 <a name="situation"></a>

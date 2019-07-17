@@ -62,18 +62,19 @@ The output will be shown in "Execute" tab of CMS in "Reports and Logs" section w
 <a name="expect"></a>
 ## What results can you expect?
 
-This extension contains a set of queries which will be run against the Schema of an application and the output will be delivered in the form of Excel Workbook. Result of each schema will be delegated to each sheet.
+This extension contains a set of queries which will be run against the Schema of an application and the output will be delivered in the form of Excel Workbook. Result of each schema will be delegated to each sheet.<br/>
+
 Please refer below url for detailed description of all validation checks.
 https://doc.castsoftware.com/display/FBP/AOP+v3.5.1+-+Rescan+User+Guide
 
 
 <a name="KnownIssues"></a>
 ## Known issues
-* none reported. Please report the issues to tooling team
+* None reported. Please report any issues to tooling team.
 
 <a name="Limitations"></a>
 ## Limitations and potential enhancements
-add any if known enhancement
+Add any if known enhancement
 
 <a name="VR"></a>
 ## Versions

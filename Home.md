@@ -1,6 +1,6 @@
 Welcome to the com.castsoftware.uc.rescanvalidate wiki!
 
-Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production. The extension is published under GNU LGPL v3 open source license.
+Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. <br/>Please consider all necessary steps to validate and to test the Extension in your environment before using it in production. The extension is published under GNU LGPL v3 open source license.
 
 # Table of content
 - [Introduction](#introduction)
@@ -18,7 +18,7 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 
 ## **Introduction**
 
-The Validation Extention executes page displays the results for the application having been run automatically as part of the after_snapshot extentions. The detail of the validation check results and actions are shown and explained below. Once the validation results have been reviewed the "Delivery advice (by Consultant) can be selected "Ready for Delivery" or "Rework Required", adding in comments if required and pressing the "Generate email summary of probes" button to email a summary of the check results.
+The Validation Extention executes page displays the results for the application having been run automatically as part of the after_snapshot extentions. The detail of the validation check results and actions are shown and explained below. <br/>Once the validation results have been reviewed the "Delivery advice (by Consultant) can be selected "Ready for Delivery" or "Rework Required", adding in comments if required and pressing the "Generate email summary of probes" button to email a summary of the check results.
 
 
 <a name="situation"></a>

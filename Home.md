@@ -23,7 +23,7 @@ The Validation Extention executes page displays the results for the application 
 
 <a name="situation"></a>
 ##  In what situation should you install this extension?
-This extension should be used compulsorily for every application which will be scanned through CAST AIP.  
+This extension should be used compulsorily for every application which will be re-scanned through CAST AIP.  
 
 
 <a name="AIPcompatibility"></a>
@@ -48,11 +48,11 @@ https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP
 <a name="Operation"></a>
 ## Operation instructions
 Source preparation and analysis configuration instructions
-FP supported license key to be used
+FP supported license key to be used.
 
 <a name="Analysis"></a>
 ### Analysis processing
-The extension will work after snapshot level (after all analyzers)
+The extension will work after snapshot level (after all analyzers).
 
 <a name="Checks"></a>
 ###  Checks to be performed upon analysis
@@ -68,11 +68,11 @@ https://doc.castsoftware.com/display/FBP/AOP+v3.5.1+-+Rescan+User+Guide
 
 <a name="KnownIssues"></a>
 ## Known issues
-* None reported. Please report any issues to tooling team.
+- None
 
 <a name="Limitations"></a>
 ## Limitations and potential enhancements
-Add any if known enhancement
+- None
 
 <a name="RN"></a>
 ##  Release Notes

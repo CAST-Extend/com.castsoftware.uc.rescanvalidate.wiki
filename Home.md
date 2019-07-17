@@ -15,7 +15,6 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
 - [Release Notes](#RN)
-- [Version](#VR)
 
 ## **Introduction**
 
@@ -62,8 +61,7 @@ The output will be shown in "Execute" tab of CMS in "Reports and Logs" section w
 <a name="expect"></a>
 ## What results can you expect?
 
-This extension contains a set of queries which will be run against the Schema of an application and the output will be delivered in the form of Excel Workbook. Result of each schema will be delegated to each sheet.<br/>
-
+This extension contains a set of queries which will be run against the Schema of an application and the output will be delivered in the form of Excel Workbook.<br/>
 Please refer below url for detailed description of all validation checks.
 https://doc.castsoftware.com/display/FBP/AOP+v3.5.1+-+Rescan+User+Guide
 
@@ -76,14 +74,11 @@ https://doc.castsoftware.com/display/FBP/AOP+v3.5.1+-+Rescan+User+Guide
 ## Limitations and potential enhancements
 Add any if known enhancement
 
-<a name="VR"></a>
-## Versions
-Version 1.0.0 
-
-
 <a name="RN"></a>
 ##  Release Notes
-Version 1.0.0 Updated Report name 
+
+#### Version 1.0.0
+- Initial publication
 
 
  

@@ -76,8 +76,9 @@ https://doc.castsoftware.com/display/FBP/AOP+v3.5.1+-+Rescan+User+Guide
 
 <a name="RN"></a>
 ##  Release Notes
-* com.castsoftware.uc.rescanvalidate.1.0.1 -- Updated the query for modified objects checks
 
+#### Version 1.0.1
+- Updated the query for modified objects checks
 #### Version 1.0.0
 - Initial publication
 

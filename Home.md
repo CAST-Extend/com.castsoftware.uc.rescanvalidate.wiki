@@ -76,8 +76,16 @@ https://doc.castsoftware.com/display/FBP/AOP+v3.5.1+-+Rescan+User+Guide
 
 <a name="RN"></a>
 ##  Release Notes
+#### Version 1.0.3
+- Issue with Batch file for connection.
+- Added additional report with some checks available in AOP.
+- The diag stability check
 #### Version 1.0.2
+- Issue with Check 8: Validation Diagnostics Stability.
+- The checks which are AMBER are marked as GO . But, we need to validate those as well. Can we change the script to mark it as “NO GO”.
+- AEFP:AETP ratio:
 - Added the batch tool along with checks reports as well.
+- Log validation check message issue says “Added and lost metric count
 #### Version 1.0.1
 - Updated the query for modified objects checks
 #### Version 1.0.0
